@@ -30,7 +30,7 @@
 ### d. Path Planning:
 ### Path planning helps to improve the printed surface quality, shape accuracy and infill distribution quality. There are various ways for path planning which can be used to print the objects which may affect the following factors in objects like raster path, grid path, spiral path and zigzag path.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/baef8515-67d7-4c96-accc-4ee88035c9e7)
+
 
 ### ●	All the processes related to pre-processing will be shown on the screen.
 ### ●	Select CAD file preparation from the visible list.
@@ -39,14 +39,18 @@
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
 ## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
+<img width="1455" height="751" alt="WhatsApp Image 2026-12-04 at 3 21 03 PM" src="https://github.com/user-attachments/assets/cb4b3f88-f322-4b5e-ab93-5fd48b4b952e" />
+<img width="1099" height="635" alt="WhatsApp Image 2026-12-04 at 3 21 08 PM" src="https://github.com/user-attachments/assets/bab85f67-7f16-4079-b6c7-fa22a101a9d8" />
+<img width="1088" height="639" alt="WhatsApp Image 2026-12-04 at 3 21 15 PM" src="https://github.com/user-attachments/assets/9de68546-603a-442d-acbc-8586ac4955e8" />
 
-## Output:
 
-### Name:
-### Register Number:
+
+
+
+
+
+### Name:CHANDRU M
+### Register Number:26016986
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
